@@ -4,7 +4,46 @@ A fast, private music player for the songs already on your Android phone. No acc
 
 Made by [Zayan Zaman](https://github.com/zayanzaman).
 
-<!-- Add screenshots to docs/screenshots and link them here, e.g. ![Home](docs/screenshots/home.png) -->
+## Download
+
+Get the latest signed APK from the [Releases page](https://github.com/zayanzaman/MusicPlayer/releases). Requires Android 11 or newer.
+
+## Screenshots
+
+### Main screens
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="230" alt="Home feed"><br><sub>Home feed</sub></td>
+    <td align="center"><img src="docs/screenshots/now_playing.png" width="230" alt="Now Playing"><br><sub>Now Playing</sub></td>
+    <td align="center"><img src="docs/screenshots/queue.png" width="230" alt="Queue"><br><sub>Queue</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/library.png" width="230" alt="Library"><br><sub>Library</sub></td>
+    <td align="center"><img src="docs/screenshots/songs.png" width="230" alt="Songs"><br><sub>Songs</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="230" alt="Search"><br><sub>Search</sub></td>
+  </tr>
+</table>
+
+### Highlights
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/smart_playlist.png" width="230" alt="Auto-managed playlists (On Repeat)"><br><sub>Auto-managed playlists (On Repeat)</sub></td>
+    <td align="center"><img src="docs/screenshots/playlist_detail.png" width="230" alt="Playlists with custom covers"><br><sub>Playlists with custom covers</sub></td>
+    <td align="center"><img src="docs/screenshots/tag_editor.png" width="230" alt="Review and edit tag changes"><br><sub>Review and edit tag changes</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/tidy_tags.png" width="230" alt="Tidy tags hub"><br><sub>Tidy tags hub</sub></td>
+    <td align="center"><img src="docs/screenshots/now_playing_alt.png" width="230" alt="Dynamic album-art themes"><br><sub>Dynamic album-art themes</sub></td>
+    <td align="center"><img src="docs/screenshots/equalizer.png" width="230" alt="Equalizer and sound effects"><br><sub>Equalizer and sound effects</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/settings_theme.png" width="230" alt="Themes, seek bars and app icons"><br><sub>Themes, seek bars and app icons</sub></td>
+    <td align="center"><img src="docs/screenshots/dark_mode.png" width="230" alt="Dark mode"><br><sub>Dark mode</sub></td>
+    <td align="center"><img src="docs/screenshots/light_mode.png" width="230" alt="Light mode"><br><sub>Light mode</sub></td>
+  </tr>
+</table>
 
 ## Features
 
